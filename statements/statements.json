@@ -1,0 +1,122 @@
+[
+  {
+    "number": 1,
+    "slug": "constructor",
+    "name": "Constructor",
+    "sentence": "Make a proposed link between things, and return it with a receipt (inputs, evidence, rule used). Making it is not accepting it.",
+    "label": "EQ-CONSTRUCTOR",
+    "formula": "EQ-CONSTRUCTOR ℛ_v(Operands, β, Context) ⇀ (e, ρ_e)"
+  },
+  {
+    "number": 2,
+    "slug": "record",
+    "name": "Record",
+    "sentence": "The record at any moment: who and what is involved, how they are linked, details such as time and place, and the standing of each link.",
+    "label": "EQ-HYPERGRAPH",
+    "formula": "EQ-HYPERGRAPH G_t = (Nodes_t, Relations_t, Dimensions_t, σ_t); e = (Kind_e, β_e, φ_e, ρ_e)"
+  },
+  {
+    "number": 3,
+    "slug": "standing",
+    "name": "Standing",
+    "sentence": "Standing is five separate notes, not one score: evidence for and against, whether it was accepted, what may be done with it, when it holds, and whether it could be measured.",
+    "label": "EQ-STATUS",
+    "formula": "EQ-STATUS σ_t(e) = (Evidence, Admission, Disposition, Validity, Measurement)_{e,t}"
+  },
+  {
+    "number": 4,
+    "slug": "attention",
+    "name": "Attention",
+    "sentence": "Attention is a budget: each piece of work gets a share, and the total must fit what is available.",
+    "label": "EQ-ATTENTION",
+    "formula": "EQ-ATTENTION 0 ≤ a_t(x) ≤ 1; ∫_Ω a_t(x) dμ(x) ≤ B_t"
+  },
+  {
+    "number": 5,
+    "slug": "two-records-side-by-side",
+    "name": "Two records side by side",
+    "sentence": "One record is about the world, the other about how the work was done. How well the work went steers where to look next; it is never evidence about the world.",
+    "label": "EQ-ADJACENCY",
+    "formula": "EQ-ADJACENCY System_t = (World_t, Factory_t, λ, α); λ: OutputReceipts → FactoryCandidates; α: EvaluatedFeedback → NextOrientation"
+  },
+  {
+    "number": 6,
+    "slug": "history",
+    "name": "History",
+    "sentence": "Nothing is overwritten. The current picture is rebuilt from everything recorded so far; a correction changes the current picture and the earlier record stays.",
+    "label": "EQ-HISTORY",
+    "formula": "EQ-HISTORY H_{t⁺} = H_t ∪ {δ}; G(t; RuleBundle) = Reduce(H_{≤t}, RuleBundle)"
+  },
+  {
+    "number": 7,
+    "slug": "watch",
+    "name": "Watch",
+    "sentence": "A Watch is a standing question: who asks, about what, how often, in what language, in how much depth, who may see it, and how it is delivered.",
+    "label": "EQ-WATCH",
+    "formula": "EQ-WATCH W = (ObserverRef, Question, Domain, Interval, Language, Depth, κ, Selection, Θ, PermissionPolicy, Delivery)"
+  },
+  {
+    "number": 8,
+    "slug": "answer",
+    "name": "Answer",
+    "sentence": "An answer to a Watch is a view of the shared record, with its evidence, its uncertainty and what it could not cover.",
+    "label": "EQ-OUTPUT",
+    "formula": "EQ-OUTPUT Y_{W,t} = Π(G_t, Ontology_t, Objects_t; W, RuleBundle, t)"
+  },
+  {
+    "number": 9,
+    "slug": "what-changed",
+    "name": "What changed",
+    "sentence": "\"What changed\" is a clear comparison of two answers: what was added, removed or revised, and why.",
+    "label": "EQ-DELTA",
+    "formula": "EQ-DELTA ΔR_W(t_a, t_b) = Diff_ComparisonPolicy(Y_{W,t_a}, Y_{W,t_b}; Lineage)"
+  },
+  {
+    "number": 10,
+    "slug": "replay",
+    "name": "Replay",
+    "sentence": "Any answer can be produced again from what was known, the rules and the question at the time.",
+    "label": "EQ-REPLAY",
+    "formula": "EQ-REPLAY Y = Execute(Snapshot, Facts, Rules, Observer, Watch, Execution)"
+  },
+  {
+    "number": 11,
+    "slug": "the-work-loop",
+    "name": "The work loop",
+    "sentence": "Propose a bounded piece of work, try it, then check and record the result. Proposing never counts as accepting.",
+    "label": "EQ-EXPANSION",
+    "formula": "EQ-EXPANSION Work_{t⁺} = Propose(Frontier_t, Observations_t, a_t); Outcomes_{t⁺} = Construct_{ℛ_v}(Work_{t⁺}); δ = AssessAndRecord(Outcomes_{t⁺}, Rules)"
+  },
+  {
+    "number": 12,
+    "slug": "stopping",
+    "name": "Stopping",
+    "sentence": "Stop when there is little left to gain, little still changing and little risk left open. Running out of time is a reason to stop, not proof of being done.",
+    "label": "EQ-STOP",
+    "formula": "EQ-STOP ĝ_t ≤ ε_g; î_t ≤ ε_i; q̂_front,t ≤ ε_q"
+  },
+  {
+    "number": 13,
+    "slug": "measures",
+    "name": "Measures",
+    "sentence": "Measure four things separately: independent support, links to other things, usefulness and change. A copied report adds no independent support.",
+    "label": "EQ-MEASURES",
+    "formula": "EQ-MEASURES Measures_t(e) = (Support, Connectedness, Utility, Change)_{e,t}"
+  },
+  {
+    "number": 14,
+    "slug": "quick-summary",
+    "name": "Quick summary",
+    "sentence": "Three yes-or-no questions: Is it in our record? Does it matter to our question? Can we rely on it? Unknown stays unknown.",
+    "label": "EQ-BOUNDARY",
+    "formula": "EQ-BOUNDARY s(e) = (b_kept, b_concern, b_rely) ∈ {0,1}³"
+  },
+  {
+    "number": 15,
+    "slug": "closure",
+    "name": "Closure",
+    "sentence": "Once recorded, a link can itself be used to build further links, so the same method works at every level.",
+    "label": "EQ-CLOSURE",
+    "formula": "EQ-CLOSURE Operands ⊆ Objects_t, |Operands| < ∞; e ∈ Objects_{t⁺} after registration"
+  }
+]

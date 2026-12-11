@@ -1,0 +1,28 @@
+# The Attention Factory
+
+> A free, open method from Evolution Labs for keeping what you know current, with a receipt for every claim: every statement tied to its source, accepting kept as a separate recorded step, and corrections added beside the old entry instead of written over it. Version 6.21, 3 November 2026, CC BY 4.0.
+
+The method is fifteen short statements, each a plain sentence with a formula. A receipt shows where a statement came from, not that it is right. The starter is a small Python program (standard library, no AI inside) that keeps such a record in a local git repository.
+
+## Start here
+
+- [README](https://github.com/evolutionlabs-dev/attention-factory/blob/main/README.md): what it is, the 15 statements, how to start, cite and join in
+- [AI.md](https://raw.githubusercontent.com/evolutionlabs-dev/attention-factory/main/AI.md): the full brief written for an AI to read on a person's behalf, with a one-week trial
+- [Start here](https://github.com/evolutionlabs-dev/attention-factory/blob/main/start-here.md): the short version for people
+
+## Statements
+
+- [Index of the 15 statements](https://github.com/evolutionlabs-dev/attention-factory/blob/main/statements/README.md): name, plain sentence and formula label for each
+- [statements.json](https://raw.githubusercontent.com/evolutionlabs-dev/attention-factory/main/statements/statements.json): the same data as JSON (number, slug, name, sentence, label, formula)
+
+## Starter
+
+- [Starter README](https://github.com/evolutionlabs-dev/attention-factory/blob/main/starter/README.md): set up a factory on your own computer
+- [Starter AGENTS.md](https://github.com/evolutionlabs-dev/attention-factory/blob/main/starter/AGENTS.md): what an AI reads before working in a starter factory
+- [factory.py](https://github.com/evolutionlabs-dev/attention-factory/blob/main/starter/factory.py): the spine, the only writer of the record
+
+## Optional
+
+- [Paper](https://github.com/evolutionlabs-dev/attention-factory/blob/main/paper/README.md): version 6.21, PDF on the v6.21 release
+- [AI-Native SDLC Kit](https://github.com/evolutionlabs-dev/ai-native-sdlc): the companion kit for running teams of AI helpers while they build
+- [Licence notice](https://github.com/evolutionlabs-dev/attention-factory/blob/main/NOTICE): what CC BY 4.0 covers here and what it does not
