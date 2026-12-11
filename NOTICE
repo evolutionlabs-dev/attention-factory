@@ -1,0 +1,29 @@
+The Attention Factory, from Evolution Labs
+Copyright (c) 2026 Evolution Accelerator, Inc. (dba Evolution Labs)
+
+Licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). The full legal code is in LICENSE and at
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Covered by CC BY 4.0: the paper "The Attention Factory" (version 6.21,
+3 November 2026), its text, mathematics and figures; the 15 statements in
+statements/; AI.md (published earlier as "Give this to your AI.txt");
+start-here.md; and the other documents in this repository, including the
+Markdown documents in starter/.
+
+Anyone may share and adapt these materials, in any medium and for any
+purpose, including commercial work, as long as they give credit, link to
+the licence and say if they made changes. Anyone may use the method
+described in these materials, including in commercial work, without asking.
+
+Code: starter/factory.py and the code in scripts/ are offered under the
+MIT License in LICENSE-CODE. This is a default that Evolution Labs is
+still to confirm.
+
+Not covered: the other documents of the Adjacent Tori series, the software
+and data of SigB (Signal Bureau), and the names and marks of Evolution Labs
+and SigB.
+
+Suggested credit:
+Alex Chompff and Codex from OpenAI, "The Attention Factory", version 6.21,
+Evolution Labs, 3 November 2026, CC BY 4.0.

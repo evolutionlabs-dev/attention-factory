@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: >-
+  If you use the Attention Factory, please cite the paper as below.
+  Suggested credit: Alex Chompff and Codex from OpenAI, "The Attention
+  Factory", version 6.21, Evolution Labs, 3 November 2026, CC BY 4.0.
+  The PDF is attached to the v6.21 release of this repository.
+title: "The Attention Factory"
+abstract: >-
+  A free, open method for keeping what you know current, with a receipt
+  for every claim. Fifteen statements, each a plain sentence with a
+  formula, and a small starter kit.
+type: software
+authors:
+  - given-names: Alex
+    family-names: Chompff
+    affiliation: Evolution Labs
+  - name: Codex from OpenAI
+version: "6.21"
+date-released: "2026-11-03"
+license: CC-BY-4.0
+repository-code: "https://github.com/evolutionlabs-dev/attention-factory"
+url: "https://www.evolutionlabs.dev/p/ai-theory-attention-factory"
+keywords:
+  - attention factory
+  - provenance
+  - receipts
+  - knowledge records
+  - AI agents
+preferred-citation:
+  type: report
+  title: "The Attention Factory"
+  authors:
+    - given-names: Alex
+      family-names: Chompff
+      affiliation: Evolution Labs
+    - name: Codex from OpenAI
+  institution:
+    name: Evolution Labs
+  publisher:
+    name: Evolution Labs
+  version: "6.21"
+  date-published: "2026-11-03"
+  year: 2026
+  month: 11
+  license: CC-BY-4.0
+  url: "https://github.com/evolutionlabs-dev/attention-factory/releases/tag/v6.21"
