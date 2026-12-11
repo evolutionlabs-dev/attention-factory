@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# The paper's PDF lives on the GitHub Release, not in the repository.
+*.pdf
+
+# A factory started inside starter/ by mistake: keep your own record out of this repository.
+starter/.git/
+starter/record/
+starter/raw/
+starter/TODAY.md
+starter/ASKS.md
+starter/crew/lanes/*.replies.txt
+
+# Editors and systems
+.DS_Store
+.vscode/
+.idea/

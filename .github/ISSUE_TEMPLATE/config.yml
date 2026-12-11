@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discussions
+    url: https://github.com/evolutionlabs-dev/attention-factory/discussions
+    about: Ask a general question, or tell us what happened when you tried the method.
+  - name: Report a security problem
+    url: https://github.com/evolutionlabs-dev/attention-factory/security/advisories/new
+    about: Report a vulnerability in the starter code privately. Do not open a public issue.

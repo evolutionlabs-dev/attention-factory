@@ -1,0 +1,43 @@
+name: Starter bug
+description: Something in starter/factory.py or the starter documents does not work as described.
+labels: ["starter", "bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste the content of your own record or sources. Commands, error messages and counts are enough. For a security problem, use private vulnerability reporting instead (see SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Starter version
+      description: The VERSION line near the top of factory.py, for example starter-0.2.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python version and operating system
+      placeholder: Python 3.12 on macOS 15
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      render: sh
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Paste the output or error message.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true

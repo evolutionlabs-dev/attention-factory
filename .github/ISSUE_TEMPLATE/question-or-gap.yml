@@ -1,0 +1,22 @@
+name: Question or gap
+description: Something in the documents is unclear, missing or wrong (but not the wording of a statement).
+labels: ["question"]
+body:
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: The file or section, for example AI.md part 7 or statements/06-history.md.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or the gap
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What you were trying to do
+      description: Optional. Leave out private names and details.

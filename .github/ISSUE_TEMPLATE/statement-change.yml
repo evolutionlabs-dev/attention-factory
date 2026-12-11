@@ -1,0 +1,80 @@
+name: Statement change proposal
+description: Propose a change to the wording of one of the 15 statements.
+title: "Statement change: "
+labels: ["statement-change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The 15 statements are the core of the method. A proposal stays open for at least 14 days, and the maintainers decide in public with a written reason. See CONTRIBUTING.md and GOVERNANCE.md.
+  - type: dropdown
+    id: statement
+    attributes:
+      label: Which statement?
+      options:
+        - 1. Constructor
+        - 2. Record
+        - 3. Standing
+        - 4. Attention
+        - 5. Two records side by side
+        - 6. History
+        - 7. Watch
+        - 8. Answer
+        - 9. What changed
+        - 10. Replay
+        - 11. The work loop
+        - 12. Stopping
+        - 13. Measures
+        - 14. Quick summary
+        - 15. Closure
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      multiple: true
+      options:
+        - Name
+        - Plain sentence
+        - Formula
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current wording
+      description: Copy it exactly from the statement's file in statements/.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed wording
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What is wrong, unclear or missing in the current wording?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: What you saw when you used the method, a passage of the paper, or another source. Leave out private names and details.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand that this proposal stays open for at least 14 days before a decision.
+          required: true
+        - label: My contribution may be published under CC BY 4.0.
+          required: true
