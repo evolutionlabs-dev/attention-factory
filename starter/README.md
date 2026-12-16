@@ -45,4 +45,4 @@ If you're part of a cohort, `python3 factory.py receipt` prints a short report (
 
 ## License
 
-The documents in this folder are licensed CC BY 4.0. Credit: "Based on the Attention Factory by Evolution Labs, CC BY 4.0." The license for `factory.py` is set by Evolution Labs before public release.
+The documents in this folder are licensed CC BY 4.0. Credit: "Based on the Attention Factory by Evolution Labs, CC BY 4.0." `factory.py` is licensed under the Apache License 2.0 (see [LICENSE-CODE](../LICENSE-CODE)).
