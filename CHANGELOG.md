@@ -2,6 +2,10 @@
 
 All notable changes to the Attention Factory are recorded here. The version follows the paper.
 
+## Licence decision (16 December 2026)
+
+The code in `starter/` and `scripts/` is licensed under the Apache License 2.0 (`LICENSE-CODE`; see `NOTICE`). This settles the default recorded in the 6.21 entry below, which named MIT as a default still to be confirmed. The method and the wording of the 15 statements are unchanged.
+
 ## 6.21 (paper dated 3 November 2026; moved here December 2026)
 
 Moved from a shared Google Drive folder to this repository. The method and the wording of the 15 statements are unchanged.
@@ -13,7 +17,7 @@ Moved from a shared Google Drive folder to this repository. The method and the w
 - The starter kit, version 0.2, in `starter/`, copied byte for byte.
 - `README.md`, `llms.txt` and `AGENTS.md` for people and AI readers.
 - The full CC BY 4.0 legal code in `LICENSE` (the Drive folder had only a summary), a `NOTICE` with the copyright, the exclusions and the suggested credit, and `CITATION.cff`.
-- `LICENSE-CODE`: MIT for the code in `starter/` and `scripts/`, as a default that Evolution Labs is still to confirm.
+- `LICENSE-CODE` for the code in `starter/` and `scripts/`. It was first added as MIT, a default still to be confirmed; see the licence decision above.
 - Contribution, governance, security and conduct files, issue forms (including the statement change proposal), a pull request template, and a release workflow.
 
 ### Changed
