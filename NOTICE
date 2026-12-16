@@ -16,9 +16,10 @@ purpose, including commercial work, as long as they give credit, link to
 the licence and say if they made changes. Anyone may use the method
 described in these materials, including in commercial work, without asking.
 
-Code: starter/factory.py and the code in scripts/ are offered under the
-MIT License in LICENSE-CODE. This is a default that Evolution Labs is
-still to confirm.
+Code: starter/factory.py and the code in scripts/ are licensed under the
+Apache License, Version 2.0, in LICENSE-CODE
+(https://www.apache.org/licenses/LICENSE-2.0). Copyright (c) 2026
+Evolution Accelerator, Inc. (dba Evolution Labs).
 
 Not covered: the other documents of the Adjacent Tori series, the software
 and data of SigB (Signal Bureau), and the names and marks of Evolution Labs

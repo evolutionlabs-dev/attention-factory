@@ -57,7 +57,7 @@ Machine-readable details are in [CITATION.cff](CITATION.cff); GitHub's "Cite thi
 ## Licence
 
 - The paper, the statements and the documents here are licensed under [CC BY 4.0](LICENSE). Share and adapt them, including for paid work, with credit to Evolution Labs. Anyone may use the method itself without asking.
-- The code in [starter/](starter/) and [scripts/](scripts/) is offered under the [MIT License](LICENSE-CODE), pending confirmation by Evolution Labs.
+- The code in [starter/](starter/) and [scripts/](scripts/) is licensed under the [Apache License 2.0](LICENSE-CODE).
 - Not covered: the software and data of SigB (Signal Bureau), the names and marks of Evolution Labs and SigB, and the other documents of the Adjacent Tori series. See [NOTICE](NOTICE).
 
 ## Join in
