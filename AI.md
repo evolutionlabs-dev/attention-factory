@@ -65,7 +65,7 @@ One folder for everything. Once it works, the person can bring each of their oth
 
 Then connect the sources. The first week is by hand so the person learns the habit and sees whether it pays. After that, the reading and upkeep can be handed to AI, as its author does: connect mail, meeting notes, calendars, shared files or news feeds so an AI reads them on a schedule, proposes record lines that each quote the exact words of their source, and drops any line whose quote cannot be found in that source. Routine lines can be accepted by a separate checking AI under the person's rules; the person accepts or disputes what bears on the standing questions, and TODAY is rebuilt for them. Connected sources without the questions and the human acceptance step just produce noise; with them, the person's memory is no longer the system.
 
-If it does not pay for itself, stop. If it does, tell the person who shared this file what happened, or post it in the repository's Discussions: https://github.com/evolutionlabs-dev/attention-factory/discussions
+If it does not pay for itself, stop. If it does, tell the person who shared this file what happened, or post it as a field note in the repository: https://github.com/evolutionlabs-dev/attention-factory/issues/new/choose
 
 AI: to begin the start, ask the person what they want to keep track of. If they are not sure, or answer with something else (a folder name, say), pick one specific thing from what you know of their work, name it, and ask them to confirm it before going on. Then help them write the first three QUESTIONS and the first lines of the RECORD.
 

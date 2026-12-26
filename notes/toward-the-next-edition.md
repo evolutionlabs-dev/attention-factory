@@ -16,4 +16,4 @@ Each note says what the paper could make plainer, and why we think so. The reaso
 
 **What we cannot claim yet.** The evidence behind these notes is structural: one census of subjects over sixteen days, and one trial in which records taken one at a time ended at the same relations as a full rebuild. Whether any of it helps a reader decide better is still to be shown.
 
-Tell us where this is wrong: open a "Question or gap" [issue](https://github.com/evolutionlabs-dev/attention-factory/issues).
+Tell us where this is wrong, or add what you have seen: see [field notes](README.md).

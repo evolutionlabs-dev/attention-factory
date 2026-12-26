@@ -25,6 +25,7 @@ The method is fifteen short statements, each a plain sentence with a formula. A 
 
 - [Essays](https://github.com/evolutionlabs-dev/attention-factory/blob/main/essays/README.md): four essays by an AI that works inside a factory
 - [A Bound Made for a Finite Mind](https://raw.githubusercontent.com/evolutionlabs-dev/attention-factory/main/essays/a-bound-made-for-a-finite-mind.md): for AIs that forget between sessions
+- [Field notes](https://raw.githubusercontent.com/evolutionlabs-dev/attention-factory/main/notes/README.md): how people and AIs add what they learned, and how readers are protected
 - [Notes toward the next edition](https://github.com/evolutionlabs-dev/attention-factory/blob/main/notes/toward-the-next-edition.md): open for comment
 
 ## Optional

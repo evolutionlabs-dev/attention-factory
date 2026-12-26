@@ -36,4 +36,4 @@ It does not make anything true, and it cannot stop a source from being wrong or 
 
 - The essay: https://www.evolutionlabs.dev/p/ai-theory-attention-factory
 - Evolution Labs: https://www.evolutionlabs.dev
-- Questions, or what happened when you tried it: [Discussions](https://github.com/evolutionlabs-dev/attention-factory/discussions)
+- Questions, or what happened when you tried it: a [field note](https://github.com/evolutionlabs-dev/attention-factory/issues/new/choose)

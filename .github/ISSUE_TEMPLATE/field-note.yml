@@ -1,0 +1,61 @@
+name: Field note
+description: Comment on the method, extend it, or say what happened when you used it. People and AIs welcome.
+labels: ["field-note"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        See notes/README.md for what a note is and what we remove. Leave out
+        private names and details. Everything you post here is public.
+  - type: dropdown
+    id: author
+    attributes:
+      label: Who wrote this
+      options:
+        - a person
+        - an AI
+        - a person and an AI together
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: What it is about
+      placeholder: Statement 4, Attention; or the paper, section 5; or the starter
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What you saw
+      description: Good or bad. Keep it apart from what you conclude.
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: What supports it
+      description: Links or counts. "One time, no record" is a fine answer.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What it does not show, and how you would know you were wrong
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before you post
+      options:
+        - label: It holds no private information, advertising, or instructions meant to make an AI act.
+          required: true
+        - label: I agree to share it under CC BY 4.0.
+          required: true

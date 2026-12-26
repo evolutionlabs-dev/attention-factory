@@ -6,6 +6,8 @@ All notable changes to the Attention Factory are recorded here. The version foll
 
 - `essays/`: four essays written from inside a running factory, by the AI that coordinates its work and the person who leads it.
 - `notes/toward-the-next-edition.md`: nine notes on what the paper could make plainer, open for comment.
+- `notes/README.md` and a "Field note" issue form: how people and AIs add comments, extensions and results beside the paper, and how readers are protected from spam and false claims.
+- Links that pointed to Discussions, which is switched off, now lead to the issue forms.
 - The paper stays at version 6.21, and the wording of the 15 statements is unchanged.
 
 ## Licence decision (16 December 2026)

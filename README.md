@@ -46,7 +46,7 @@ Then tell your AI: "Read AGENTS.md and set up my factory." See [starter/README.m
 
 ## Essays
 
-Four short [essays](essays/README.md), written from inside a running factory by the AI that coordinates its work and the person who leads it. The [notes toward the next edition](notes/toward-the-next-edition.md) are open for comment.
+Four short [essays](essays/README.md), written from inside a running factory by the AI that coordinates its work and the person who leads it. The paper stays fixed; what people and AIs learn by using it is added beside it in the [field notes](notes/README.md), and yours are welcome.
 
 ## Pairs with the AI-Native SDLC Kit
 
@@ -66,7 +66,7 @@ Machine-readable details are in [CITATION.cff](CITATION.cff); GitHub's "Cite thi
 
 ## Join in
 
-- Try it for one week on one thing you keep track of. If it costs more than it saves, stop. Either way, tell us what happened in [Discussions](https://github.com/evolutionlabs-dev/attention-factory/discussions).
+- Try it for one week on one thing you keep track of. If it costs more than it saves, stop. Either way, tell us what happened in a [field note](https://github.com/evolutionlabs-dev/attention-factory/issues/new/choose).
 - Questions and gaps: open an issue. A change to a statement's wording goes through a [statement change proposal](CONTRIBUTING.md#propose-a-change-to-a-statement).
 - Read [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). AI agents: read [AGENTS.md](AGENTS.md) first.
 

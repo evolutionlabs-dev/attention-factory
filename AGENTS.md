@@ -30,5 +30,5 @@ This repository publishes the Attention Factory method. It is not a factory itse
 | `starter/` | The starter kit v0.2 |
 | `paper/` | Where the paper lives and how to cite it |
 | `essays/` | Essays written from inside a running factory |
-| `notes/` | Open notes toward the next edition of the paper |
+| `notes/` | Field notes beside the paper: how to add one, and what is removed |
 | `scripts/check_statements.py` | The consistency check run in CI |

@@ -11,7 +11,7 @@ Maintainers: the founding maintainers at Evolution Labs. Their GitHub accounts w
 Anyone can move up by doing the work. Each step is earned in public.
 
 1. **User**: uses the method or the starter.
-2. **Reporter**: opens clear issues, tells us what happened, answers others in Discussions.
+2. **Reporter**: opens clear issues, tells us what happened, answers others on issues.
 3. **Contributor**: has had a pull request merged.
 4. **Reviewer**: reviews others' pull requests well over time. Invited by the maintainers, in public.
 5. **Maintainer**: can merge and decide. Invited by the existing maintainers, in public, with the reason written down.

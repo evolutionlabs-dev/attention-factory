@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping. The most useful thing you can do is try the method for a week and tell us what happened, good or bad, in [Discussions](https://github.com/evolutionlabs-dev/attention-factory/discussions).
+Thank you for helping. The most useful thing you can do is try the method for a week and tell us what happened, good or bad, in a [field note](https://github.com/evolutionlabs-dev/attention-factory/issues/new/choose).
 
 ## Ways to help
 
