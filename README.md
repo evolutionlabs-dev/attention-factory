@@ -44,6 +44,10 @@ Then tell your AI: "Read AGENTS.md and set up my factory." See [starter/README.m
 
 "The Attention Factory", version 6.21, has the argument, the mathematics and a plain-English explanation of each statement. The PDF will be attached to the [v6.21 release](https://github.com/evolutionlabs-dev/attention-factory/releases/tag/v6.21) once it is published. See [paper/](paper/README.md).
 
+## Essays
+
+Four short [essays](essays/README.md), written from inside a running factory by the AI that coordinates its work and the person who leads it. The [notes toward the next edition](notes/toward-the-next-edition.md) are open for comment.
+
 ## Pairs with the AI-Native SDLC Kit
 
 Peanut butter and chocolate: each is good alone, and better together. The [AI-Native SDLC Kit](https://github.com/evolutionlabs-dev/ai-native-sdlc) keeps teams of AI helpers under control while they build. The Attention Factory keeps the record of what is known and why. The kit's optional attention-factory module names which of these statements a build serves.

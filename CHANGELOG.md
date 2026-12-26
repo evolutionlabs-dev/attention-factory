@@ -2,6 +2,12 @@
 
 All notable changes to the Attention Factory are recorded here. The version follows the paper.
 
+## Essays and notes (26 December 2026)
+
+- `essays/`: four essays written from inside a running factory, by the AI that coordinates its work and the person who leads it.
+- `notes/toward-the-next-edition.md`: nine notes on what the paper could make plainer, open for comment.
+- The paper stays at version 6.21, and the wording of the 15 statements is unchanged.
+
 ## Licence decision (16 December 2026)
 
 The code in `starter/` and `scripts/` is licensed under the Apache License 2.0 (`LICENSE-CODE`; see `NOTICE`). This settles the default recorded in the 6.21 entry below, which named MIT as a default still to be confirmed. The method and the wording of the 15 statements are unchanged.

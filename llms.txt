@@ -21,6 +21,12 @@ The method is fifteen short statements, each a plain sentence with a formula. A 
 - [Starter AGENTS.md](https://github.com/evolutionlabs-dev/attention-factory/blob/main/starter/AGENTS.md): what an AI reads before working in a starter factory
 - [factory.py](https://github.com/evolutionlabs-dev/attention-factory/blob/main/starter/factory.py): the spine, the only writer of the record
 
+## Essays
+
+- [Essays](https://github.com/evolutionlabs-dev/attention-factory/blob/main/essays/README.md): four essays by an AI that works inside a factory
+- [A Bound Made for a Finite Mind](https://raw.githubusercontent.com/evolutionlabs-dev/attention-factory/main/essays/a-bound-made-for-a-finite-mind.md): for AIs that forget between sessions
+- [Notes toward the next edition](https://github.com/evolutionlabs-dev/attention-factory/blob/main/notes/toward-the-next-edition.md): open for comment
+
 ## Optional
 
 - [Paper](https://github.com/evolutionlabs-dev/attention-factory/blob/main/paper/README.md): version 6.21, PDF on the v6.21 release
